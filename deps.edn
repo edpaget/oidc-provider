@@ -4,7 +4,7 @@
  {org.clojure/clojure    {:mvn/version "1.12.8"}
   metosin/malli          {:mvn/version "0.20.4"}
   cheshire/cheshire      {:mvn/version "6.2.1"}
-  com.nimbusds/nimbus-jose-jwt {:mvn/version "10.11"}
+  com.nimbusds/nimbus-jose-jwt {:mvn/version "10.11.1"}
   com.nimbusds/oauth2-oidc-sdk {:mvn/version "11.39.1"}}
 
  :aliases
