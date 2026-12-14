@@ -74,7 +74,7 @@
     (when authorization-header
       (let [[scheme encoded] (str/split authorization-header #" " 2)]
         (when (and encoded (= (str/lower-case scheme) "basic"))
-          (let [decoded (String. (.decode (Base64/getDecoder) encoded))]
+          (let [decoded (String. (.decode (Base64/getDecoder) ^String encoded))]
             (when (str/includes? decoded ":")
               (let [[client-id client-secret] (str/split decoded #":" 2)]
                 {:client-id     (URLDecoder/decode ^String client-id "UTF-8")
